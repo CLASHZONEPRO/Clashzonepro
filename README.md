@@ -10,6 +10,11 @@
 
 <a href="https://patelnationnews.blogspot.com/"><img src="https://img.shields.io/badge/Blogger-Patel_Nation_News-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger — Patel Nation News" /></a>
 <a href="https://www.youtube.com/@patelnationnews"><img src="https://img.shields.io/badge/YouTube-@patelnationnews-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube — @patelnationnews" /></a>
+
+</div>
+
+<div align="center">
+
 <a href="https://instagram.com/gopal_prime"><img src="https://img.shields.io/badge/Instagram-@gopal__prime-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram — @gopal_prime" /></a>
 <a href="https://search.google.com/search-console/about"><img src="https://img.shields.io/badge/Search_Console-verified-4285F4?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Google Search Console — verified" /></a>
 
@@ -60,15 +65,14 @@ Sites I run and maintain, all live:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=CLASHZONEPRO&show_icons=true&include_all_commits=true&bg_color=0D0B18&border_color=7C3AED&title_color=C084FC&icon_color=A855F7&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com/?user=CLASHZONEPRO&background=0D0B18&border=7C3AED&stroke=7C3AED&ring=A855F7&fire=F5C76A&currStreakNum=EDE9FE&currStreakLabel=C084FC&sideNums=C084FC&sideLabels=9CA3AF&dates=9CA3AF" alt="Streak" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=CLASHZONEPRO&show_icons=true&bg_color=0D0B18&border_color=7C3AED&title_color=C084FC&icon_color=A855F7&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
+<img height="160" src="https://streak-stats.demolab.com/?user=CLASHZONEPRO&background=0D0B18&border=7C3AED&stroke=7C3AED&ring=A855F7&fire=F5C76A&currStreakNum=EDE9FE&currStreakLabel=C084FC&sideNums=C084FC&sideLabels=9CA3AF&dates=9CA3AF" alt="Streak" />
 
 </div>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CLASHZONEPRO&layout=compact&langs_count=6&bg_color=0D0B18&border_color=7C3AED&title_color=C084FC&text_color=C9D1D9" alt="Top languages" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CLASHZONEPRO&theme=tokyonight" alt="Profile summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CLASHZONEPRO&theme=tokyonight" alt="Profile summary" />
 
 </div>
 
