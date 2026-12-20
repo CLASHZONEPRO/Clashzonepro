@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://patelnationnews.blogspot.com/">
-  <img src="https://img.shields.io/badge/Patel%20Nation%20News-Read%20the%20site-7c3aed?style=for-the-badge&logo=blogger&logoColor=white" alt="Patel Nation News" />
+  <img src="https://img.shields.io/badge/Patel%20Nation%20News-patelnationnews.blogspot.com-7c3aed?style=for-the-badge&logoColor=white" alt="Patel Nation News" />
 </a>
 <a href="https://instagram.com/gopal_prime">
   <img src="https://img.shields.io/badge/Instagram-%40gopal__prime-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @gopal_prime" />
