@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Gopal Patel — Founder & Editor, Patel Nation News" width="100%" />
+  <img src="assets/assets/banner.svg" alt="Gopal Patel — Founder & Editor, Patel Nation News" width="100%" />
 </div>
 
 <div align="center">
