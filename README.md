@@ -41,11 +41,9 @@ I run the newsroom end to end: reporting and verifying stories, writing and publ
 
 Sites I run and maintain, all live:
 
-| Site | What it does | Link |
-|---|---|---|
-| **Patel Nation News** | Hindi news for Balotra, Barmer, Jaisalmer, Rajasthan and India, with a 5-page daily ePaper | [patelnationnews.blogspot.com](https://patelnationnews.blogspot.com/) |
-| **Balotra Help (Balotra Seva)** | Public information and citizen support — emergency numbers, district officer contacts, arzi (application) formats | [balotrahelp.blogspot.com](https://balotrahelp.blogspot.com) |
-| **GSSS Parlu** | School website for Govt. Sr. Sec. School, Parlu — admissions, results, schemes and downloads | [gsss-parlu.vercel.app](https://gsss-parlu.vercel.app) |
+- **[Patel Nation News](https://patelnationnews.blogspot.com/)** — Hindi news for Balotra, Barmer, Jaisalmer, Rajasthan and India, with a 5-page daily ePaper.
+- **[Balotra Help (Balotra Seva)](https://balotrahelp.blogspot.com)** — public information and citizen support: emergency numbers, district officer contacts, arzi (application) formats.
+- **[GSSS Parlu](https://gsss-parlu.vercel.app)** — school website for Govt. Sr. Sec. School, Parlu: admissions, results, schemes and downloads.
 
 ## Newsroom at a glance
 
