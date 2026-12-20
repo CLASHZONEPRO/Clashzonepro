@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Gopal Patel — Founder and Editor, Patel Nation News">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b0b33"/>
+      <stop offset="45%" stop-color="#3b0f6b"/>
+      <stop offset="100%" stop-color="#12061f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e9d5ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#c084fc" stroke-width="1">
+    <path d="M0 80 H1280 M0 160 H1280 M0 240 H1280"/>
+    <path d="M160 0 V320 M480 0 V320 M800 0 V320 M1120 0 V320"/>
+  </g>
+  <ellipse cx="640" cy="170" rx="430" ry="150" fill="url(#glow)"/>
+  <g fill="#e9d5ff" opacity="0.8">
+    <circle cx="220" cy="90" r="2.5"/><circle cx="1060" cy="120" r="2"/><circle cx="900" cy="70" r="1.8"/>
+    <circle cx="330" cy="250" r="2"/><circle cx="1000" cy="255" r="2.2"/><circle cx="700" cy="60" r="1.6"/>
+  </g>
+  <text x="640" y="140" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="1">Gopal Patel</text>
+  <text x="640" y="182" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#d8b4fe" letter-spacing="4">FOUNDER &amp; EDITOR · PATEL NATION NEWS</text>
+  <rect x="440" y="205" width="400" height="2" fill="url(#line)"/>
+  <text x="640" y="245" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#c4b5fd">Hindi news from Balotra, Rajasthan · ePaper · YouTube Shorts · Reels</text>
+</svg>
