@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Gopal Patel, Founder and Editor of Patel Nation News">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Gopal Patel, Founder and Editor of Patel Nation News">
   <title>Gopal Patel — Founder &amp; Editor, Patel Nation News</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -38,53 +38,53 @@
       <stop offset="50%" stop-color="#c084fc" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#f5c76a" stop-opacity="0.35"/>
     </linearGradient>
-    <clipPath id="frame"><rect x="0" y="0" width="1280" height="360"/></clipPath>
+    <clipPath id="frame"><rect x="0" y="0" width="1000" height="330"/></clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect width="1000" height="330" fill="url(#bg)"/>
 
     <g stroke="#c084fc" stroke-width="1" opacity="0.07">
-      <path d="M0 72H1280M0 144H1280M0 288H1280"/>
-      <path d="M160 0V360M320 0V360M480 0V360M640 0V360M800 0V360M960 0V360M1120 0V360"/>
+      <path d="M0 66H1000M0 132H1000M0 264H1000"/>
+      <path d="M125 0V330M250 0V330M375 0V330M500 0V330M625 0V330M750 0V330M875 0V330"/>
     </g>
 
-    <ellipse cx="640" cy="150" rx="520" ry="185" fill="url(#halo)">
+    <ellipse cx="500" cy="145" rx="420" ry="165" fill="url(#halo)">
       <animate attributeName="opacity" values="0.6;1;0.6" dur="7s" repeatCount="indefinite"/>
     </ellipse>
-    <ellipse cx="1105" cy="310" rx="280" ry="130" fill="url(#halo2)">
+    <ellipse cx="860" cy="285" rx="230" ry="110" fill="url(#halo2)">
       <animate attributeName="opacity" values="0.35;0.9;0.35" dur="9s" repeatCount="indefinite"/>
     </ellipse>
 
     <g fill="#e9d5ff">
-      <circle cx="188" cy="98" r="2.4"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="5s" repeatCount="indefinite" begin="0s"/></circle>
-      <circle cx="1092" cy="84" r="2"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="6.5s" repeatCount="indefinite" begin="0.8s"/></circle>
-      <circle cx="352" cy="262" r="1.9"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="7.5s" repeatCount="indefinite" begin="1.6s"/></circle>
-      <circle cx="966" cy="252" r="2.2"><animate attributeName="opacity" values="0.1;0.75;0.1" dur="5.6s" repeatCount="indefinite" begin="2.2s"/></circle>
-      <circle cx="762" cy="58" r="1.7"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="8s" repeatCount="indefinite" begin="0.4s"/></circle>
-      <circle cx="512" cy="44" r="1.6"><animate attributeName="opacity" values="0.1;0.55;0.1" dur="6s" repeatCount="indefinite" begin="3s"/></circle>
-      <circle cx="1150" cy="196" r="1.8"><animate attributeName="opacity" values="0.1;0.65;0.1" dur="7s" repeatCount="indefinite" begin="1.2s"/></circle>
-      <circle cx="132" cy="206" r="1.7"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="6.8s" repeatCount="indefinite" begin="2.6s"/></circle>
+      <circle cx="146" cy="94" r="2.4"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="5s" repeatCount="indefinite" begin="0s"/></circle>
+      <circle cx="856" cy="80" r="2"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="6.5s" repeatCount="indefinite" begin="0.8s"/></circle>
+      <circle cx="276" cy="252" r="1.9"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="7.5s" repeatCount="indefinite" begin="1.6s"/></circle>
+      <circle cx="756" cy="242" r="2.2"><animate attributeName="opacity" values="0.1;0.75;0.1" dur="5.6s" repeatCount="indefinite" begin="2.2s"/></circle>
+      <circle cx="596" cy="54" r="1.7"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="8s" repeatCount="indefinite" begin="0.4s"/></circle>
+      <circle cx="400" cy="40" r="1.6"><animate attributeName="opacity" values="0.1;0.55;0.1" dur="6s" repeatCount="indefinite" begin="3s"/></circle>
+      <circle cx="900" cy="190" r="1.8"><animate attributeName="opacity" values="0.1;0.65;0.1" dur="7s" repeatCount="indefinite" begin="1.2s"/></circle>
+      <circle cx="104" cy="198" r="1.7"><animate attributeName="opacity" values="0.1;0.5;0.1" dur="6.8s" repeatCount="indefinite" begin="2.6s"/></circle>
     </g>
 
-    <rect x="-460" y="0" width="460" height="360" fill="url(#sweep)">
-      <animate attributeName="x" values="-460;1280" dur="10s" repeatCount="indefinite"/>
+    <rect x="-380" y="0" width="380" height="330" fill="url(#sweep)">
+      <animate attributeName="x" values="-380;1000" dur="10s" repeatCount="indefinite"/>
     </rect>
 
-    <rect x="436" y="46" width="408" height="32" rx="16" fill="#0d0720" fill-opacity="0.55" stroke="url(#pillStroke)" stroke-width="1.1"/>
-    <text x="640" y="67" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="3.2" fill="#d8b4fe">BALOTRA · RAJASTHAN · INDIA</text>
+    <rect x="312" y="36" width="376" height="34" rx="17" fill="#0d0720" fill-opacity="0.55" stroke="url(#pillStroke)" stroke-width="1.1"/>
+    <text x="500" y="58" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="3.4" fill="#d8b4fe">BALOTRA · RAJASTHAN · INDIA</text>
 
-    <text x="640" y="182" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="1.5" fill="url(#nameFill)">GOPAL PATEL</text>
+    <text x="500" y="168" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="1.2" fill="url(#nameFill)">GOPAL PATEL</text>
 
-    <rect x="490" y="208" width="300" height="2.4" rx="1.2" fill="url(#rule)">
+    <rect x="370" y="190" width="260" height="2.2" rx="1.1" fill="url(#rule)">
       <animate attributeName="opacity" values="0.65;1;0.65" dur="4.5s" repeatCount="indefinite"/>
     </rect>
 
-    <text x="640" y="254" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="2.4" fill="#ede9fe">FOUNDER &amp; EDITOR · PATEL NATION NEWS</text>
+    <text x="500" y="230" text-anchor="middle" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="1.8" fill="#ede9fe">FOUNDER &amp; EDITOR · PATEL NATION NEWS</text>
 
-    <text x="640" y="298" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Mangal, Inter, sans-serif" font-size="21" fill="#f5c76a" opacity="0.95">सच की आवाज़, आपके दरवाज़े से</text>
+    <text x="500" y="272" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Mangal, Inter, sans-serif" font-size="21" fill="#f5c76a" opacity="0.95">सच की आवाज़, आपके दरवाज़े से</text>
 
-    <rect x="0" y="356" width="1280" height="4" fill="url(#rule)" opacity="0.85"/>
-    <rect width="1280" height="360" fill="none" stroke="#000000" stroke-opacity="0.28" stroke-width="44"/>
+    <rect x="0" y="326" width="1000" height="4" fill="url(#rule)" opacity="0.85"/>
+    <rect width="1000" height="330" fill="none" stroke="#000000" stroke-opacity="0.28" stroke-width="40"/>
   </g>
 </svg>
